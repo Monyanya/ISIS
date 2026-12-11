@@ -1,0 +1,8 @@
+duration_s=60 nodes=3 cycles_started=407203 cycles_completed=407202
+timeouts=1 invalid_results=0 over_200us=0
+min_us=106.669 avg_us=108.851 max_us=167.151 p50_us=108.806 p95_us=110.029 p99_us=110.984
+samples=8145 histogram_count=8145 exit_code=0
+unfinished_cycles=1 cycle_accounting=PASS
+completed_at_least_100000=PASS
+completed_within_200us=PASS
+valid_completed_results=PASS

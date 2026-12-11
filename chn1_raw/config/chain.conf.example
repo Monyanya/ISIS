@@ -1,0 +1,11 @@
+node_count=3
+busy_poll=1
+spin=1
+payload_size=1024
+process_iters=4
+cycle_timeout_us=2000
+ready_timeout_ms=3000
+csv_every=50
+stop_on_over_200us=1
+progress_every=1000
+rt_priority=0
